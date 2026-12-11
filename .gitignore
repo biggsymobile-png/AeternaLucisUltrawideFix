@@ -1,0 +1,6 @@
+bin/
+obj/
+Installer/bin/
+Installer/obj/
+*.user
+.vs/

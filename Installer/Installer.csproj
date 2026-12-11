@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <AssemblyName>AeternaLucisUltrawideFix-Installer</AssemblyName>
+    <RootNamespace>AeternaLucisUltrawideInstaller</RootNamespace>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Version>2.0.7</Version>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <SelfContained>true</SelfContained>
+    <PublishSingleFile>true</PublishSingleFile>
+    <PublishTrimmed>true</PublishTrimmed>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
+    <DebugType>none</DebugType>
+    <!-- Path to the built mod DLL that gets embedded -->
+    <ModDll Condition="'$(ModDll)' == ''">..\bin\Release\net6.0\AeternaLucisUltrawide.dll</ModDll>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="$(ModDll)" LogicalName="AeternaLucisUltrawide.dll" />
+  </ItemGroup>
+
+</Project>
